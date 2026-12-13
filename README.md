@@ -1,5 +1,5 @@
 ![Windows Compatibility](https://img.shields.io/badge/Windows-10%2C%2011-blue)
-![Downloads](https://img.shields.io/github/downloads/LonDEV-pixel/BIP39-Seed-Phrase-Checker/total)
+![Downloads](https://img.shields.io/github/downloads/LonDEV-pixel/BIP39-Seed-Phrase-Generator/total)
 
 # BIP39 Seed Phrase Generator
 

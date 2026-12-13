@@ -14,7 +14,7 @@ There are two ways to use BIP39 Seed Phrase Generator:
 
 ### Option A — Download a release (recommended)
 
-Grab the latest build from the [Releases page]([https://github.com/](https://github.com/LonDEV-pixel/BIP39-Seed-Phrase-Checker/releases) No Python installation needed. Just run the Seed Phrase Generator.exe
+Grab the latest build from the [Releases page](https://github.com/LonDEV-pixel/BIP39-Seed-Phrase-Checker/releases). No Python installation needed. Just run the Seed Phrase Generator.exe
 
 ### Option B — Run from source
 

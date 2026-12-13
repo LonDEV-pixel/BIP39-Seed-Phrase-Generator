@@ -43,4 +43,4 @@ python main.py
 
 ## Downloads
 
-Latest public builds are on the [Releases page]([https://github.com/](https://github.com/LonDEV-pixel/BIP39-Seed-Phrase-Checker/releases)
+Latest public builds are on the [Releases page](https://github.com/LonDEV-pixel/BIP39-Seed-Phrase-Checker/releases).
